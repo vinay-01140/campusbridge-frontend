@@ -1,0 +1,8 @@
+C:\Users\user\Documents\campusBridge\frontend\src\App.jsx
+C:\Users\user\Documents\campusBridge\frontend\src\main.jsx
+C:\Users\user\Documents\campusBridge\frontend\src\pages
+C:\Users\user\Documents\campusBridge\frontend\src\styles.css
+C:\Users\user\Documents\campusBridge\frontend\src\pages\AdminDashboard.jsx
+C:\Users\user\Documents\campusBridge\frontend\src\pages\Login.jsx
+C:\Users\user\Documents\campusBridge\frontend\src\pages\Register.jsx
+C:\Users\user\Documents\campusBridge\frontend\src\pages\StudentDashboard.jsx
