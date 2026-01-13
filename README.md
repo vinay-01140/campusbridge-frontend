@@ -41,8 +41,12 @@ VITE_API_URL=https://campusbridge-backend-dx7y.onrender.com/api
 
 ## Deployment
 Frontend: Netlify
+
 Backend: Render
+
 Database: MongoDB Atlas
+## frontend url :
+https://caampusbridge.netlify.app/
 
 ## 👨‍💻 Author
 Vinay
