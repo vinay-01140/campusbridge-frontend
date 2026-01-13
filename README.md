@@ -1,16 +1,51 @@
-# React + Vite
+## 📌 Project Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Campus Bridge is a MERN stack web application designed to improve communication between students and administrators through suggestions and announcements.
 
-Currently, two official plugins are available:
+# Campus Bridge – Frontend (React + Vite)
+This is the **frontend** of the Campus Bridge application, built using **React** and **Vite**.  
+It provides a fast and responsive user interface for students and administrators to interact with campus suggestions and announcements.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tech Stack
+- React
+- Vite
+- Axios
+- JWT Authentication
+- ESLint
 
-## React Compiler
+## ✨ Features
+- User Registration and Login
+- Role-based access (Student / Admin)
+- Submit and view suggestions
+- View announcements
+- Secure API communication
+- Fast Refresh (HMR)
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🔌 Backend Integration
+The frontend communicates with a backend deployed on **Render** using REST APIs.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Backend Base URL:**
+https://campusbridge-backend-dx7y.onrender.com
+
+
+**Environment Variable:**
+VITE_API_URL=https://campusbridge-backend-dx7y.onrender.com/api
+
+ ## Build for production
+ npm run build
+ 
+ ## Preview production build
+ npm run preview
+
+## Deployment
+Frontend: Netlify
+Backend: Render
+Database: MongoDB Atlas
+
+## 👨‍💻 Author
+Vinay
+B.Tech CSE (AIML)
+Campus Bridge – MERN Stack Project
+ 
