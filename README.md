@@ -10,8 +10,6 @@ It provides a fast and responsive user interface for students and administrators
 - React
 - Vite
 - Axios
-- JWT Authentication
-- ESLint
 
 ## ✨ Features
 - User Registration and Login
